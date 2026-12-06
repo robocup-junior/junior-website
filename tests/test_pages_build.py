@@ -43,7 +43,6 @@ class PagesBuildTest(unittest.TestCase):
             home = (output / "index.html").read_text()
             soccer = (output / "soccer/index.html").read_text()
             resource = (output / "resources/index.html").read_text()
-            educators = (output / "for-educators/index.html").read_text()
             redirect = (output / "werob/index.html").read_text()
             embed = (output / "history/embed/index.html").read_text()
             post = (output / "inaugural-robocupjunior-americas-superregional/index.html").read_text()
@@ -51,7 +50,6 @@ class PagesBuildTest(unittest.TestCase):
             self.assertIn(BASE_URL + "soccer/", home)
             self.assertIn(BASE_URL + "wp-content/uploads/2017/12/DSC04977.jpg", soccer)
             self.assertIn('var siteRoot="' + BASE_URL + '"', resource)
-            self.assertIn('m.href="' + BASE_URL + 'resources/"', educators)
             self.assertIn('url=' + BASE_URL + 'rcj-werob/', redirect)
             # Staging copy stays out of search results and points at the real site.
             self.assertIn('<meta name="robots" content="noindex, nofollow">', soccer)

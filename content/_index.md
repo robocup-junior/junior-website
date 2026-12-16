@@ -34,6 +34,10 @@
         {
           "label": "Find an event",
           "url": "/events/"
+        },
+        {
+          "label": "Join the community on Discord",
+          "url": "https://discord.gg/45pxMQY4nJ"
         }
       ],
       "image_lines": [

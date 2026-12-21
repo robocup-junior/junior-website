@@ -8,12 +8,6 @@
   overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
 }
 
-/* Anchored targets clear the fixed 75px menu bar on wide screens */
-.rules-league, .rules-year, .rules-index { scroll-margin-top: 24px; }
-@media (min-width: 1153px) {
-  .rules-league, .rules-year, .rules-index { scroll-margin-top: 99px; }
-}
-
 /* ---- Year index ---------------------------------------------------------- */
 .rules-index {
   background: var(--rcj-surface);

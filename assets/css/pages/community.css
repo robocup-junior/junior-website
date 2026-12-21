@@ -51,8 +51,6 @@
 .entry-content .community-toc li { margin: 0; }
 .entry-content .community-toc a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; background: var(--rcj-white); border: 1px solid var(--rcj-border); border-radius: 999px; color: var(--rcj-navy); font-weight: 600; text-decoration: none; }
 .entry-content .community-toc a:hover { border-color: var(--rcj-lavender); color: var(--rcj-lavender-text); }
-/* Anchored sections clear the fixed 75px menu bar */
-.entry-content [id] { scroll-margin-top: 96px; }
 .entry-content .community-anchor { height: 0; margin-top: 56px; }
 
 /* People: one wrapping grid per group, square photos at one size */

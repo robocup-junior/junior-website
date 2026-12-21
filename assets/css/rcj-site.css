@@ -109,6 +109,12 @@ a:focus-visible:hover { outline: var(--rcj-focus); }
   #access ul li { padding: 0 .4em; }
   #access a { padding: 0 .4em; }
 }
+/* Anchor jumps stop 24px below the top of the window, and below the
+ * 75px menu bar where the theme fixes it (above 1152px). */
+html { scroll-padding-top: 24px; }
+@media (min-width: 1153px) {
+  html { scroll-padding-top: 99px; }
+}
 /* Open the last two menus' dropdowns leftwards so they stay on screen */
 #prime_nav > li:nth-last-child(-n+2) > ul { left: auto; right: 0; }
 #prime_nav > li:nth-last-child(-n+2) ul ul { left: auto; right: 100%; }

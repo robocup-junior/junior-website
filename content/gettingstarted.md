@@ -176,7 +176,7 @@ No. Any platform is allowed, and classroom kits are a great start. Rescue Simula
 {{< wp-buttons >}}
 {{< wp-button-item url="https://lists.robocup.org/mm/lists/robocup-junior.lists.robocup.org/" text="Mailing List" >}}
 {{< wp-button-item url="https://junior.forum.robocup.org/" text="RoboCupJunior Forum" >}}
-{{< wp-button-item url="/discord/" text="Join the Community Discord" >}}
+{{< wp-button-item url="https://robocup-junior.github.io/soccer-rules/discord/" text="Join the Community Discord" >}}
 {{< /wp-buttons >}}
 
 {{< wp-prose >}}

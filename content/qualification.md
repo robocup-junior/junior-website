@@ -102,7 +102,7 @@ RoboCupJunior has **over 40 active regions** worldwide, and new regions are alwa
 {{< gs-steps >}}
 1.  **Check the list first.** Your region may already have a Regional Representative, or a nearby region may welcome your teams to its events.
 2.  **Get in touch.** Email us at junior_execs \[@\] lists.robocup.org. Tell us where you are, who is involved (schools, clubs, universities, volunteers) and what you hope to run. We can connect you with others doing RoboCup in your region.
-3.  **Connect with the community.** Join the [Discord](/discord/) and [Forum](https://junior.forum.robocup.org/) to meet organizers who have started regions before.
+3.  **Connect with the community.** Join the [Discord](https://robocup-junior.github.io/soccer-rules/discord/) and [Forum](https://junior.forum.robocup.org/) to meet organizers who have started regions before.
 4.  **Start small.** Many regions begin with workshops and a local event using the entry-level divisions, then grow towards a regional qualifying tournament.
 5.  **Become an accredited region.** Regional committees are recognised by the RoboCup Federation and follow its Regional Committee Procedures and Accreditation Guidelines. Find the guidelines, FAQ and how to apply on the [RoboCup Regional Committees](https://robocup.org/organization/regional_committees) page.
 {{< /gs-steps >}}

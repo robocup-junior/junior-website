@@ -33,7 +33,7 @@ New to RoboCupJunior? There’s still time to start a team this season. See [How
 
 ## Stay Up to Date
 
-Follow RoboCup Germany on [YouTube](https://www.youtube.com/@robocupgermany), [Instagram](https://www.instagram.com/robocupgermany/) and [LinkedIn](https://www.linkedin.com/company/robocup-germany), and join the [RoboCupJunior Community Discord](https://robocup-junior.github.io/soccer-rules/discord/) for announcements. Questions about the event can go to the organizers at rc27 [@] robocup.de.
+Follow RoboCup Germany on [YouTube](https://www.youtube.com/@robocupgermany), [Instagram](https://www.instagram.com/robocupgermany/) and [LinkedIn](https://www.linkedin.com/company/robocup-germany), and join the [RoboCupJunior Community Discord](/discord/) for announcements. Questions about the event can go to the organizers at rc27 [@] robocup.de.
 
 See you in Nuremberg!
 {{< /wp-prose >}}

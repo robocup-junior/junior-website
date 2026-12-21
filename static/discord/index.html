@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!--
+  Stable link to the RoboCupJunior Community Discord: https://junior.robocup.org/discord/
+
+  Every Discord link on the site points here instead of at the invite, so an
+  expired or rotated invite is fixed in this one file. It used to live only
+  in the soccer-rules repo (robocup-junior.github.io/soccer-rules/discord/);
+  that copy still exists for old links, so update both when the invite changes.
+
+  This sits in static/ rather than content/ so Hugo copies it as-is: no site
+  header, footer or theme CSS to load before the redirect fires.
+
+  To change the invite, replace the URL in all three places below.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting to the RoboCupJunior Discord</title>
+  <!-- Keep this redirect page out of search results; the site pages that link here are what should rank. -->
+  <meta name="robots" content="noindex">
+  <!-- Invite URL 1 of 3: tells crawlers the real destination. -->
+  <link rel="canonical" href="https://discord.gg/DCN9aR3qyy">
+  <!-- Invite URL 2 of 3: the redirect itself. A delay of 0 sends visitors on immediately, and it works without JavaScript. -->
+  <meta http-equiv="refresh" content="0; url=https://discord.gg/DCN9aR3qyy">
+</head>
+<body>
+  <!-- Invite URL 3 of 3: fallback for browsers that block meta refresh. -->
+  <p>Redirecting to the RoboCupJunior Community Discord. If nothing happens, <a href="https://discord.gg/DCN9aR3qyy">follow this link</a>.</p>
+</body>
+</html>

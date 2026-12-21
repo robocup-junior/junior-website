@@ -39,6 +39,20 @@ docker run --rm \
     check / 200
     check /feed/ 301 /index.xml
     check /feed 301 /index.xml
+    check /feed/atom/ 301 /index.xml
+    check /rss 301 /index.xml
+    check /category/news/feed/ 301 /category/news/index.xml
+    check /category/rescue/rescue-maze/feed/ 301 /index.xml
+    check /comments/feed/ 301 /index.xml
+    check /author/adminrobocup-org/feed/ 301 /index.xml
+    check /author/adminrobocup-org/ 301 /category/news/
+    check /home-page/ 301 /
+    check /rcj-soccer-lightweight/ 301 /soccer/
+    check /onstage-preliminary 301 /onstage/
+    check /robocupjuniorrescue-league-simulation/ 301 /rcj-rescue-sim/
+    check /previous-years-rules/ 301 /previous-rules/
+    check /feedback/ 404
+    check /soccer-feed/ 404
     check /about 301 /about/
     check /about/ 200
     check /.junior-release 404

@@ -37,7 +37,7 @@
         },
         {
           "label": "Join the community on Discord",
-          "url": "https://robocup-junior.github.io/soccer-rules/discord/"
+          "url": "/discord/"
         }
       ],
       "image_lines": [

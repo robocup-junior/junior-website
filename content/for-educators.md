@@ -56,7 +56,7 @@ A common worry is that teachers must be highly technical to run a robotics progr
 1.  **Start small.** One or two teams in an entry-level division is a great first season. Successful programs grow over time.
 2.  **Use what you have.** Classroom kits are fine. [Starting a Team](/robocup-beginners-guide/) covers platforms, costs, practice fields and tutorials.
 3.  **Get in touch when you’re ready to compete.** You don’t need to contact anyone to start. Your Regional Representative can help you find events. [No Regional Representative?](/qualification/#no-regional-representative)
-4.  **Connect with other mentors.** The [Forum](https://junior.forum.robocup.org/) and [Discord](https://robocup-junior.github.io/soccer-rules/discord/) are full of teachers and mentors happy to help.
+4.  **Connect with other mentors.** The [Forum](https://junior.forum.robocup.org/) and [Discord](/discord/) are full of teachers and mentors happy to help.
 {{< /gs-steps >}}
 
 {{< wp-prose >}}

@@ -90,7 +90,7 @@ You can also email the Soccer League Committee: <span class="lg-email">robocupju
 
 {{< league-actions >}}
 {{< league-btn url="https://junior.forum.robocup.org/c/robocupjunior-soccer/5" text="Junior Forum" accent="true" >}}
-{{< league-btn url="https://robocup-junior.github.io/soccer-rules/discord/" text="Discord invitation" accent="true" >}}
+{{< league-btn url="/discord/" text="Discord invitation" accent="true" >}}
 {{< /league-actions >}}
 {{< /league-section >}}
 

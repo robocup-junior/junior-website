@@ -12,8 +12,12 @@
 {{- if or .IsHome (eq .Kind "term") (eq .Kind "section") }}{{ with .Paginator }}{{ if gt .PageNumber 1 }}{{ $path = .URL }}{{ end }}{{ end }}{{ end -}}
 {{- $path = strings.TrimPrefix (urls.Parse site.BaseURL).Path $path | strings.TrimPrefix "/" -}}
 {{- $canonical := printf "%s%s" site.BaseURL $path -}}
-<link rel="canonical" href="{{ $canonical }}">
-{{ if not hugo.IsServer }}<script data-goatcounter="https://robocupjunior.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{{ end }}
+{{- /* GoatCounter counts a page under its canonical path. The 404 page has
+     none, and counts each miss as /404 followed by the address asked for. */}}
+{{ if eq .Kind "404" }}<script>window.goatcounter={path:function(p){return "/404"+p}};</script>
+{{ else }}<link rel="canonical" href="{{ $canonical }}">
+{{ end }}
+{{- if not hugo.IsServer }}<script data-goatcounter="https://robocupjunior.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{{ end }}
 {{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" title="{{ site.Title }} News" href="{{ .Permalink }}">{{ end }}
 {{- $description := .Description | default (.Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 160) | default site.Params.description }}
 {{- $image := .Params.featured_image | default .Params.banner_image | default site.Params.ogImage }}

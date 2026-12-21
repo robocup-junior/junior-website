@@ -107,8 +107,14 @@ Forum lists fetch recent topics during each build. If a feed cannot be
 reached or parsed, the site uses the saved list in `data/forum_fallbacks.json`.
 
 The site is built by `.github/workflows/deploy.yml` and served from s1; see
-`infra/README.md`. The server redirects `/feed/` to `/index.xml` so existing
-WordPress RSS subscribers can follow the feed.
+`infra/README.md`. The server redirects old WordPress feeds (`/feed/`,
+`/category/<slug>/feed/` and others) to Hugo's RSS files, and some old page
+addresses to their new pages; the list is at the top of `infra/nginx.conf`.
+Changes there reach the server only after the steps in `infra/README.md`
+under "Updating the stack".
+
+GoatCounter counts a visit to a missing page as `/404` followed by the address
+asked for, for example `/404/rcj-soccer-open/`.
 
 The news feed is `/index.xml` (posts only). Old `/?p=<id>` and `/?page_id=<id>`
 links are redirected by a script on the homepage.

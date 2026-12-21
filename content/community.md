@@ -86,7 +86,7 @@ Our International Committees are the heart of RoboCupJunior. Made up of dedicate
 <div id="volunteers" class="community-anchor"></div>
 
 {{< about-grid cols="2" >}}
-{{< about-card title="International Volunteer Community" level="2" url="https://robocup-junior.github.io/soccer-rules/discord/" button="Join the Community Discord" >}}
+{{< about-card title="International Volunteer Community" level="2" url="/discord/" button="Join the Community Discord" >}}
 Around the world, an extensive RoboCup community dedicates its time to growing RoboCup in their own regions. Each year, a network of RoboCup volunteers comes to support the running of RoboCupJunior International events.
 
 To be part of this network, we highly recommend joining our Discord and registering as a potential volunteer. That way you will hear about calls for volunteers at SuperRegional and International events.
@@ -109,7 +109,7 @@ We invite you to become a part of the global RoboCupJunior family. Whether youâ€
 {{< about-card title="Forum" url="https://junior.forum.robocup.org/" button="RoboCupJunior Forum" >}}
 **Visit the RoboCupJunior Forum** to connect with others, ask questions, and share ideas.
 {{< /about-card >}}
-{{< about-card title="Discord" url="https://robocup-junior.github.io/soccer-rules/discord/" button="Join the Community Discord" >}}
+{{< about-card title="Discord" url="/discord/" button="Join the Community Discord" >}}
 **Join the RoboCupJunior Community Discord** to connect to current and former RoboCup participants and organizers.
 {{< /about-card >}}
 {{< /about-grid >}}

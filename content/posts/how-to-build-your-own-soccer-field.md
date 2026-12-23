@@ -27,12 +27,14 @@ The **Field Build Guide** is a step-by-step guide to building a practice field o
 {{< wp-prose >}}
 ## 3D model of the field
 
-The Soccer Committee also publishes a CAD model of the field and goals as a STEP file (May 2026 version). Open it in CAD software such as Fusion, Onshape, FreeCAD or SolidWorks to take measurements, plan your cuts or adapt the design to your materials, or preview it in your browser first. Always check the model against the current field specification.
+The Soccer Committee also publishes a CAD model of the field and goals (2027 version) as STEP and IGES files, and as the FreeCAD source file. Open it in CAD software such as Fusion, Onshape, FreeCAD or SolidWorks to take measurements, plan your cuts or adapt the design to your materials, or preview it in your browser first. Always check the model against the current field specification.
 {{< /wp-prose >}}
 
 {{< wp-buttons >}}
-{{< wp-button-item url="https://raw.githubusercontent.com/robocup-junior/soccer-rules/refs/heads/master/media/CAD/SoccerField_202605.step" text="Download the CAD model (STEP, 140 KB)" >}}
-{{< wp-button-item url="https://3dviewer.net/#model=https://raw.githubusercontent.com/robocup-junior/soccer-rules/refs/heads/master/media/CAD/SoccerField_202605.step" text="Preview the field in 3D" >}}
+{{< wp-button-item url="https://raw.githubusercontent.com/robocup-junior/soccer-rules/refs/heads/master/media/CAD/SoccerField_2027.step" text="Download the CAD model (STEP, 241 KB)" >}}
+{{< wp-button-item url="https://raw.githubusercontent.com/robocup-junior/soccer-rules/refs/heads/master/media/CAD/SoccerField_2027.iges" text="Download the CAD model (IGES, 206 KB)" >}}
+{{< wp-button-item url="https://raw.githubusercontent.com/robocup-junior/soccer-rules/refs/heads/master/media/CAD/SoccerField_2027.FCStd" text="Download the FreeCAD file (265 KB)" >}}
+{{< wp-button-item url="https://3dviewer.net/#model=https://raw.githubusercontent.com/robocup-junior/soccer-rules/refs/heads/master/media/CAD/SoccerField_2027.step" text="Preview the field in 3D" >}}
 {{< /wp-buttons >}}
 
 {{< wp-image image="/wp-content/uploads/2025/01/SoccerFieldDrawings-1024x724.png" alt="Technical drawings of the Soccer field: the field plan with dimensions, a 3D view of the field and goal, and wall details" figure-class="aligncenter size-large is-resized" wrapper-class="wp-block-image" >}}

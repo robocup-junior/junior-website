@@ -178,12 +178,14 @@
 .rcjp .rcjp-card-title a:focus-visible { outline: none; }
 .rcjp-card-excerpt { margin: 8px 0 0; color: var(--rcj-muted); font-size: 1rem; line-height: 1.5; }
 
-/* Archives: one card per row, 240px thumbnail beside date, title and excerpt */
+/* Archives: one card per row, 240px thumbnail beside date, title and excerpt.
+ * The thumbnail column is as tall as the card, so the image is fitted
+ * inside it rather than cropped; spare space shows the column colour. */
 .rcjp-archive { max-width: 960px; margin: 0 auto; }
 .rcjp-cards-archive { grid-template-columns: minmax(0, 1fr); gap: 20px; }
 .rcjp-cards-archive .rcjp-card { flex-direction: row; align-items: stretch; }
 .rcjp-cards-archive .rcjp-card-thumb { flex: 0 0 240px; }
-.rcjp-cards-archive .rcjp-card-thumb img { height: 100%; min-height: 150px; aspect-ratio: auto; }
+.rcjp-cards-archive .rcjp-card-thumb img { height: 100%; min-height: 150px; aspect-ratio: auto; object-fit: contain; }
 .rcjp-cards-archive .rcjp-card-body { align-self: center; padding: 20px 24px; }
 .rcjp-cards-archive .rcjp-card-title { font-size: 1.25rem; }
 

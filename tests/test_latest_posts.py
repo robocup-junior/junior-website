@@ -29,6 +29,11 @@ class LatestPostsTest(unittest.TestCase):
                 ROOT / "layouts" / "_shortcodes" / "latest-posts.html",
                 site / "layouts" / "_shortcodes" / "latest-posts.html",
             )
+            (site / "layouts" / "_partials").mkdir()
+            shutil.copy(
+                ROOT / "layouts" / "_partials" / "card-image.html",
+                site / "layouts" / "_partials" / "card-image.html",
+            )
             (site / "data" / "wordpress-posts.json").write_text(
                 json.dumps({str(i): {"author": "Editor"} for i in range(1, 4)}),
                 encoding="utf-8",

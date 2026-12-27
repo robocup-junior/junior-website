@@ -7,6 +7,7 @@
     "soccer"
   ],
   "featured_image": "/wp-content/uploads/2025/01/SoccerFieldDrawings.png",
+  "card": {"image": "news/how-to-build-your-own-soccer-field.png", "background": "#ffffff"},
   "wordpress_excerpt": "<p>The Soccer Committee provides a helpful starting guide document to help build your own field.</p>\n"
 }
 

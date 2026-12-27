@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2024/11/53863673616_19aea93f0d_z.jpg",
+  "card": {"image": "news/how-to-get-the-most-out-of-robocupjunior.jpg"},
   "wordpress_excerpt": "<p>Note: I originally wrote this quick post during the setup days of RoboCup 2016 in Leipzig. It &hellip;</p>\n"
 }
 

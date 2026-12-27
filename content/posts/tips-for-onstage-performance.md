@@ -7,6 +7,7 @@
     "onstage"
   ],
   "featured_image": "/wp-content/uploads/2025/01/onstage_performance.png",
+  "card": {"image": "news/tips-for-onstage-performance.png", "background": "#ffffff"},
   "wordpress_excerpt": "<p>Tips for creating a great OnStage performance from the 2022 OTC member Nicolas Doyon.</p>\n"
 }
 

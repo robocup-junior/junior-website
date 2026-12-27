@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2026/04/1776278960733.jpeg",
+  "card": {"image": "news/robocup-2026-is-coming.jpeg", "crop": "1280x853 Bottom"},
   "wordpress_excerpt": "<p>Join us from June 30 to July 6 at Songdo Convensia, South Korea, for a week of &hellip;</p>\n"
 }
 

@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2025/08/RoboCupJunior-25-Years1.jpg",
+  "card": {"image": "news/robocupjunior25.jpg", "background": "#ffffff"},
   "wordpress_excerpt": "<p>This year marks a major milestone – 25 years of RoboCupJunior!Since its beginnings in the late 1990s, &hellip;</p>\n"
 }
 

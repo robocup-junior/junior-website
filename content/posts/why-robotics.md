@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2026/01/53570158896_a14c83aa75_o-scaled.jpg",
+  "card": {"image": "news/why-robotics.jpg"},
   "wordpress_excerpt": "<p>Robotics is more than an extracurricular activity. In classrooms around the world, it has become one of &hellip;</p>\n"
 }
 

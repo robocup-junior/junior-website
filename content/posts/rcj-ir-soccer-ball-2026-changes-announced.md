@@ -7,6 +7,7 @@
     "soccer"
   ],
   "featured_image": "/wp-content/uploads/2025/01/close-scaled.jpg",
+  "card": {"image": "news/rcj-ir-soccer-ball-2026-changes-announced.jpg"},
   "wordpress_excerpt": "<p>Soccer Lightweight Ball changes in 2026 Starting in 2026, Lightweight Soccer will be moving to a new &hellip;</p>\n"
 }
 

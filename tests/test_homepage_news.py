@@ -23,7 +23,8 @@ class HomepageTest(unittest.TestCase):
         (site / "data").mkdir()
         (site / "hugo.toml").write_text('baseURL = "https://example.test/"\n', encoding="utf-8")
         (site / "layouts" / "home.html").write_text('{{ partial "home.html" . }}', encoding="utf-8")
-        shutil.copy(ROOT / "layouts" / "_partials" / "home.html", site / "layouts" / "_partials" / "home.html")
+        for partial in ("home.html", "card-image.html"):
+            shutil.copy(ROOT / "layouts" / "_partials" / partial, site / "layouts" / "_partials" / partial)
         (site / "data" / "wordpress-posts.json").write_text("{}", encoding="utf-8")
         front, _ = json.JSONDecoder().raw_decode((ROOT / "content" / "_index.md").read_text(encoding="utf-8"))
         if home_overrides:

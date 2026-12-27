@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2025/08/logo_b.png",
+  "card": {"image": "news/incheon2026.png", "background": "#ffffff"},
   "wordpress_excerpt": "<p>The RoboCup Federation was excited to launch RoboCup 2026 at the Closing Ceremony in Salvador, Brazil. Watch &hellip;</p>\n"
 }
 

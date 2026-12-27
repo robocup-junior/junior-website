@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2026/04/WEROB_2026-scaled.png",
+  "card": {"image": "news/call-for-participation-werob-2026.png", "crop": "1200x800 Top"},
   "wordpress_excerpt": "<p>WEROB (Workshop on Education and Robotics), part of RoboCup 2026, invites researchers, educators, and students to submit &hellip;</p>\n"
 }
 

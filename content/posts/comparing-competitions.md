@@ -9,6 +9,7 @@
   ],
   "section_css": "getting-started",
   "featured_image": "/wp-content/uploads/2024/10/cropped-O031-scaled-1.jpeg",
+  "card": {"image": "news/comparing-competitions.jpeg"},
   "description": "How RoboCupJunior compares with FIRST, VEX and the World Robot Olympiad: robots, hardware, programming and the pathway each program offers."
 }
 

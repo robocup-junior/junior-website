@@ -201,7 +201,7 @@ Avoid:
 
 - White background, 1px `--rcj-border`, 12px radius, 20–24px padding.
 - **Text sits on the card, not on the photo.** Images go on top at a fixed
-  ratio (3:2 leagues, 16:9 or 16:7 news) with `object-fit: cover`.
+  ratio (3:2 for leagues and news) with `object-fit: cover`.
 - The whole card may be one link; the title is the link text and decorative
   "Read more →" text is `aria-hidden`.
 - Hover: soft shadow `0 8px 24px rgba(0,18,66,.12)` and a pink title. No
@@ -210,10 +210,14 @@ Avoid:
 
 ### News
 
-- Homepage: the six newest **news** posts as compact cards (thumbnail 16:7,
-  date, title). Below 800px they become a list with 96px square thumbnails.
-- Archive pages (`/category/…`): one card per row with a 240px thumbnail,
-  date, title and excerpt in a 960px column; below 800px the same 96px list.
+- Homepage: the six newest **news** posts as compact cards (3:2 picture,
+  date, title). Below 800px they become a list with 108px wide pictures.
+- Archive pages (`/category/…`): one card per row with a 240px picture,
+  date, title and excerpt in a 960px column; below 800px the same 108px list.
+- **Card pictures** are made at build time from one original in
+  `assets/news/`. Photos are cropped to fill the card. Logos and banners are
+  shown whole on their own background colour, never on grey. Posters are cut
+  to the part that reads at card size. The settings are in the README.
 - **Single posts:** the featured photo as a banner with the title on a solid
   navy panel (pink left edge); posts without a photo get a plain navy banner.
   Under it, a meta row (author, date, category chips: navy on
@@ -244,8 +248,8 @@ Avoid:
 ## 6. Images
 
 - **Size before uploading:** no wider than 1600px for page images, 600px for
-  headshots, and 512px for post thumbnails. Aim for under 300 KB per image
-  (JPEG quality around 82). Photos are JPEG; logos and graphics are PNG or SVG.
+  headshots, and at least 480px for news card originals. Aim for under 300 KB
+  per image (JPEG quality around 82). Photos are JPEG; logos and graphics are PNG or SVG.
 - Always include `width` and `height` (or a fixed `aspect-ratio`) so the page
   doesn't jump while loading. Use `loading="lazy"` for everything below the
   first screen.

@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2026/10/robocup-2027-nuremberg-logo.jpg",
+  "card": {"image": "news/robocup-2027-nuremberg.jpg"},
   "wordpress_excerpt": "<p>RoboCup 2027 will be held from June 17 to 21, 2027, at the Nuremberg Exhibition Center in Germany. Watch the trailer and find out how RoboCupJunior teams can qualify.</p>\n"
 }
 

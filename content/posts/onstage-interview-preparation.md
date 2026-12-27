@@ -7,6 +7,7 @@
     "onstage"
   ],
   "featured_image": "/wp-content/uploads/2024/10/53666018354_884e9ebc33_o-1024x683.jpg",
+  "card": {"image": "news/onstage-interview-preparation.jpg"},
   "description": "How RoboCupJunior OnStage teams can prepare for the Technical Interview: what judges look for, a pre-interview checklist and tips for the live feature demonstration."
 }
 

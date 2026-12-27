@@ -6,7 +6,7 @@
 {{- $p := site.GetPage (.Get "path") -}}
 {{- if not $p }}{{ errorf "gs-article: no page at %q (%s)" (.Get "path") .Position }}{{ end -}}
 <div class="gs-article">
-  {{- with $p.Params.featured_image }}<div class="gs-article-thumb"><img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async"></div>{{ end }}
+  {{- with partial "card-image.html" $p | strings.TrimSpace }}<div class="gs-article-thumb">{{ . | safeHTML }}</div>{{ end }}
   <div class="gs-article-body">
     <p class="gs-article-kicker">{{ .Get "kicker" | default "Read more" }}</p>
     <p class="gs-article-title"><a href="{{ $p.RelPermalink }}">{{ $p.LinkTitle }}</a></p>

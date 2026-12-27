@@ -220,7 +220,7 @@
 .gs-article:hover .gs-article-arrow { transform: translateX(4px); }
 .gs-article:focus-within { outline: var(--rcj-focus); outline-offset: 3px; }
 .gs-article-title a:focus-visible { outline: none; }
-@media (max-width: 600px) { .gs-article-thumb { width: 64px; height: 48px; } }
+@media (max-width: 600px) { .gs-article-thumb { width: 72px; height: 48px; } }
 @media (prefers-reduced-motion: reduce) { .gs-article, .gs-article-arrow { transition: none; } }
 
 /* Getting Started path: numbered steps through the section's pages, the

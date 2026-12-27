@@ -1,3 +1,4 @@
+import hashlib
 import json
 import re
 import shutil
@@ -30,6 +31,12 @@ def jpeg_size(path):
             height, width = struct.unpack(">HH", data[position + 5:position + 9])
             return width, height
         position += 2 + length
+
+
+def unused_originals(root):
+    """Pictures in assets/news/ that no post names, in any front matter format."""
+    posts = "".join(path.read_text(encoding="utf-8") for path in (root / "content" / "posts").glob("*.md"))
+    return [path.name for path in (root / "assets" / "news").iterdir() if f"news/{path.name}" not in posts]
 
 
 class CardImageTest(unittest.TestCase):
@@ -75,12 +82,51 @@ class CardImageTest(unittest.TestCase):
         self.assertIn('src="/photo.jpg"', (public / "post" / "index.html").read_text(encoding="utf-8"))
 
     def test_every_news_original_is_used(self):
-        fronts = [json.JSONDecoder().raw_decode(text)[0] for text in
-                  (path.read_text(encoding="utf-8") for path in (ROOT / "content" / "posts").glob("*.md"))
-                  if text.startswith("{")]
-        used = {front["card"]["image"] for front in fronts if "card" in front}
-        stored = {f"news/{path.name}" for path in (ROOT / "assets" / "news").iterdir()}
-        self.assertEqual(stored - used, set())
+        self.assertEqual(unused_originals(ROOT), [])
+
+    def test_originals_named_in_yaml_posts_count_as_used(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "assets" / "news").mkdir(parents=True)
+            (root / "content" / "posts").mkdir(parents=True)
+            (root / "assets" / "news" / "my-post.jpg").touch()
+            (root / "assets" / "news" / "forgotten.jpg").touch()
+            (root / "content" / "posts" / "my-post.md").write_text(
+                "---\ntitle: My post\ncard:\n  image: news/my-post.jpg\n---\nText.\n", encoding="utf-8")
+            self.assertEqual(unused_originals(root), ["forgotten.jpg"])
+
+    def test_article_cards_use_the_card_picture(self):
+        """The league pages' article lists and the single article card."""
+        with tempfile.TemporaryDirectory() as temporary:
+            site = Path(temporary)
+            for folder in ("assets/news", "content/posts", "data", "layouts/_partials", "layouts/_shortcodes"):
+                (site / folder).mkdir(parents=True)
+            (site / "hugo.toml").write_text('baseURL = "https://example.test/"\n', encoding="utf-8")
+            (site / "layouts" / "page.html").write_text("{{ .Content }}", encoding="utf-8")
+            for path in ("_partials/card-image.html", "_shortcodes/latest-posts.html", "_shortcodes/gs-article.html"):
+                shutil.copy(ROOT / "layouts" / path, site / "layouts" / path)
+            (site / "assets" / "news" / "wide.png").write_bytes(png(1001, 253))
+            for name in ("saved", "new"):
+                (site / "content" / "posts" / f"{name}.md").write_text(
+                    f"---\ntitle: {name}\ndate: 2026-01-01T12:00:00\ncategories: [soccer]\n"
+                    "card:\n  image: news/wide.png\n---\nText.\n", encoding="utf-8")
+            saved = {"content_hash": hashlib.md5(b"Text.\n").hexdigest(), "title": "saved",
+                     "date": "2026-01-01T12:00:00", "image": "", "author": "",
+                     "html": '<li><div class="wp-block-latest-posts__featured-image alignright">'
+                             '<img src="/old-300x75.png"></div><b>Saved card</b></li>'}
+            (site / "data" / "latest-posts.json").write_text(json.dumps({"soccer": {
+                "limit": 5, "excerpt_words": 5, "classes": "", "items": {"/posts/saved/": saved}}}), encoding="utf-8")
+            (site / "data" / "wordpress-posts.json").write_text("{}", encoding="utf-8")
+            (site / "content" / "soccer.md").write_text('---\ntitle: Soccer\n---\n{{< latest-posts category="soccer" >}}', encoding="utf-8")
+            (site / "content" / "teach.md").write_text('---\ntitle: Teach\n---\n{{< gs-article path="/posts/new" >}}', encoding="utf-8")
+            result = subprocess.run(["hugo", "--source", str(site)], capture_output=True, text=True, timeout=60)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            soccer = (site / "public" / "soccer" / "index.html").read_text(encoding="utf-8")
+            self.assertIn("Saved card", soccer)
+            self.assertNotIn("old-300x75", soccer)
+            self.assertEqual(soccer.count('width="480" height="320"'), 2)
+            teach = (site / "public" / "teach" / "index.html").read_text(encoding="utf-8")
+            self.assertEqual(teach.count('width="480" height="320"'), 1)
 
 
 if __name__ == "__main__":

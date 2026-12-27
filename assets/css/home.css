@@ -133,7 +133,7 @@
   .rcjh-strip-list { flex-direction: column; gap: 12px; }
   .rcjh-grid-3 { grid-template-columns: 1fr; }
   .rcjh-band { padding: 48px 0; }
-  /* News becomes a list: small square thumbnail beside the title */
+  /* News becomes a list: small picture beside the title */
   .rcjh-news { gap: 12px; }
   .rcjh-news-item { flex-direction: row; align-items: flex-start; gap: 14px; padding: 12px; }
   .rcjh-news-thumb { flex: 0 0 108px; width: 108px; border: 1px solid var(--rcj-border); border-radius: 8px; }

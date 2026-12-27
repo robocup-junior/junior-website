@@ -34,7 +34,8 @@ front matter. The new post uses YAML front matter between `---` lines.
 
 Give a post a picture by putting the original in `assets/news/` and naming it
 in front matter. The build makes the small card picture, so no thumbnail is
-needed:
+needed. The same picture is used on the homepage, category lists, related
+posts, league pages and For Educators:
 
 ```yaml
 card:

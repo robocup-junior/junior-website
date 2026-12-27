@@ -7,17 +7,23 @@
 {{- $posts := where (where site.RegularPages "Section" "posts") "Params.categories" "intersect" $categories -}}
 <ul class="{{ $config.classes }}">
 {{- range first $config.limit $posts }}
-  {{- $post := . -}}
   {{- $original := index $config.items (lower .RelPermalink) -}}
   {{- $metadata := index (index hugo.Data "wordpress-posts") (printf "%v" .Params.wordpress_id) -}}
   {{- $author := .Params.author | default "" -}}
   {{- with $metadata }}{{ with .author }}{{ $author = . }}{{ end }}{{ end -}}
   {{- $image := .Params.featured_image | default "" -}}
+  {{- $picture := "" -}}
+  {{- with partial "card-image.html" . | strings.TrimSpace -}}
+    {{- $picture = printf `<div class="wp-block-latest-posts__featured-image alignright">%s</div>` . -}}
+  {{- end -}}
   {{- if and $original (eq $original.content_hash (md5 .RawContent)) (eq $original.title .Title) (eq $original.date (.Date.Format "2006-01-02T15:04:05")) (eq $original.author $author) (eq $original.image $image) -}}
-    {{- $original.html | safeHTML -}}
+    {{- /* The saved card, with its old thumbnail swapped for the card picture. */ -}}
+    {{- $html := $original.html -}}
+    {{- if .Params.card }}{{ $html = $html | replaceRE `^<li>(<div class="wp-block-latest-posts__featured-image.*?</div>)?` (printf "<li>%s" $picture) }}{{ end -}}
+    {{- $html | safeHTML -}}
   {{- else -}}
     <li>
-      {{- with $image }}<div class="wp-block-latest-posts__featured-image alignright"><a href="{{ $post.RelPermalink }}" aria-label="{{ $post.Title }}"><img loading="lazy" src="{{ . }}" class="attachment-medium size-medium wp-post-image" alt=""></a></div>{{ end -}}
+      {{- $picture | safeHTML -}}
       <a class="wp-block-latest-posts__post-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
       {{- with $author }}<div class="wp-block-latest-posts__post-author">by {{ . }}</div>{{ end -}}
       <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}" class="wp-block-latest-posts__post-date">{{ .Date.Format "January 2, 2006" }}</time>

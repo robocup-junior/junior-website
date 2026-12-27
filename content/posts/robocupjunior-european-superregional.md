@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2025/01/cropped-robocup-def.jpg",
+  "card": {"image": "news/robocupjunior-european-superregional.jpg", "background": "#ffffff"},
   "wordpress_excerpt": "<p>The European RoboCupJunior Championships will be held in Bari, Italy from 4-7 June 2025!</p>\n"
 }
 

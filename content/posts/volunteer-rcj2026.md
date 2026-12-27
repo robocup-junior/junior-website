@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2026/03/RCJ2026-Call-for-Volunteers.png",
+  "card": {"image": "news/volunteer-rcj2026.png", "crop": "1095x730 TopLeft"},
   "wordpress_excerpt": "<p>Join the Global RoboCupJunior Team in Incheon, South Korea Why Volunteer? Volunteering at RoboCupJunior is a unique &hellip;</p>\n"
 }
 

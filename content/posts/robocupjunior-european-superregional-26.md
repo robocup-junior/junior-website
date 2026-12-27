@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2026/03/RCJEC2026_Logo_Full_v3.webp",
+  "card": {"image": "news/robocupjunior-european-superregional-26.webp", "background": "#b0cb07"},
   "wordpress_excerpt": "<p>The RoboCupJunior European Championship 2026 takes place in Vienna from June 3-6, 2026 at Marx Halle. It &hellip;</p>\n"
 }
 

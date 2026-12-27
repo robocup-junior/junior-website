@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2025/01/Imagem10.png",
+  "card": {"image": "news/robocup-2025-salvador-brazil.png", "background": "#ffffff"},
   "wordpress_excerpt": "<p>The 2025 RoboCup Internationals will take place in July in Salvador, Brazil. Look out for more details and we cannot wait to see you at our 25th RoboCupJunior event!</p>\n"
 }
 

@@ -7,6 +7,7 @@
     "soccer"
   ],
   "featured_image": "/wp-content/uploads/2025/01/53674413452_61f2824229_o-scaled.jpg",
+  "card": {"image": "news/entry-league-resources.jpg"},
   "wordpress_excerpt": "<p>Entry League Community Resources RoboCup Junior Australia Tutorial for Soccer Omni-Drive Omnidrive robots use four motors, to &hellip;</p>\n"
 }
 

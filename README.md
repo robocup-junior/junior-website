@@ -25,11 +25,26 @@ Design rules (colours, type, layout, components, images, accessibility) are in
 | `hugo.toml` | Site settings and the main menu (desktop and mobile menus are both built from `[[menus.main]]`) |
 | `layouts/` | Hugo templates |
 | `assets/css/` | Site styles: `rcj-site.css` (colours and site-wide rules), `home.css` (homepage), plus styles copied from WordPress |
+| `assets/news/` | One original picture per news post, for its card |
 | `static/` | Images, PDFs, theme files and scripts |
 
 New post: `hugo new content posts/my-post.md`, then set `draft: false` in
 the settings at the top of the file when ready. Those settings are called
 front matter. The new post uses YAML front matter between `---` lines.
+
+Give a post a picture by putting the original in `assets/news/` and naming it
+in front matter. The build makes the small card picture, so no thumbnail is
+needed:
+
+```yaml
+card:
+  image: news/my-post.jpg
+  background: "#ffffff"   # logos: show the whole image on this colour
+  crop: 1200x800 Top      # posters: use only this part of the image
+```
+
+A photo needs only `image`. `featured_image` is separate: it sets the banner
+on the post itself and the picture in link previews.
 
 Edit the text in the Markdown files with normal Markdown syntax. The fields at
 the top control the title, date, URL and other page settings. Add a

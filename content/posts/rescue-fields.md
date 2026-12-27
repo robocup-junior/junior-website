@@ -10,6 +10,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2017/12/line.jpg",
+  "card": {"image": "news/rescue-fields.jpg"},
   "wordpress_excerpt": "<p>Setting up a Rescue Line or Rescue Maze field does not need to be difficult or expensive. &hellip;</p>\n"
 }
 

@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2025/01/53674413452_61f2824229_o-1-scaled.jpg",
+  "card": {"image": "news/robocupjunior-open-source-robotics-for-any-platform.jpg"},
   "wordpress_excerpt": "<p>One of the defining strengths of RoboCupJunior is its open-source, platform-agnostic approach to robotics. Students are not &hellip;</p>\n"
 }
 

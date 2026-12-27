@@ -97,11 +97,8 @@
     </header>
     <ul class="rcjh-grid rcjh-grid-3 rcjh-plain rcjh-news">
       {{ range . }}
-      {{ $meta := index (index hugo.Data "wordpress-posts") (printf "%v" .Params.wordpress_id) }}
-      {{ $thumb := .Params.featured_image }}
-      {{ with $meta }}{{ with index .images "kahuna-featured-third" }}{{ $thumb = . }}{{ end }}{{ end }}
       <li><article class="rcjh-news-item">
-        <div class="rcjh-news-thumb">{{ with $thumb }}<img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async">{{ end }}</div>
+        <div class="rcjh-news-thumb">{{ partial "card-image.html" . }}</div>
         <div class="rcjh-news-body">
           <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
           <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>

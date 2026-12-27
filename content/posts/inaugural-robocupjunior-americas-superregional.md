@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2025/01/robocup-2025-no-outline-v2.png",
+  "card": {"image": "news/inaugural-robocupjunior-americas-superregional.png", "background": "#ffffff"},
   "wordpress_excerpt": "<p>Registration is now Open! Registration for the Inaugural RoboCupJunior Americas SuperRegional in April 2025 is now open! &hellip;</p>\n"
 }
 

@@ -1,0 +1,32 @@
+{{- /* The picture on a news card (homepage news, category lists, related
+     posts): one 480x320 JPEG, made from the post's original at build time.
+     Args: the post. Front matter:
+       card:
+         image: news/my-post.jpg   original, in assets/news/
+         background: "#ffffff"     show the whole image on this colour (logos)
+         crop: 1200x800 Top        cut this part out first (posters)
+     With only `image`, the picture is cropped to fill the card. Posts without
+     `card` show their featured_image, cropped by the browser. */ -}}
+{{- $page := . -}}
+{{- with .Params.card -}}
+  {{- $card := . -}}
+  {{- with resources.Get $card.image -}}
+    {{- $picture := . -}}
+    {{- with $card.crop }}{{ $picture = $picture.Process (printf "crop %s" .) }}{{ end -}}
+    {{- with $card.background -}}
+      {{- $picture = $picture.Process (printf "fit 440x280 jpg q90 %s" .) -}}
+      {{- /* Pad past the edge, then trim, so odd sizes still end at 480x320. */ -}}
+      {{- $y := add (div (sub 320 $picture.Height) 2) 1 -}}
+      {{- $x := add (div (sub 480 $picture.Width) 2) 1 -}}
+      {{- $picture = $picture | images.Filter (images.Padding $y $x .) -}}
+      {{- $picture = $picture.Process "crop 480x320 Center jpg q90" -}}
+    {{- else -}}
+      {{- $picture = $picture.Process "fill 480x320 Smart jpg q82" -}}
+    {{- end -}}
+    <img src="{{ $picture.RelPermalink }}" width="480" height="320" alt="" loading="lazy" decoding="async">
+  {{- else -}}
+    {{- errorf "%s: card image %q is not in assets/" $page.File.Path $card.image -}}
+  {{- end -}}
+{{- else -}}
+  {{- with .Params.featured_image }}<img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async">{{ end -}}
+{{- end -}}

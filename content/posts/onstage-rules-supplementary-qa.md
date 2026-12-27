@@ -7,6 +7,7 @@
     "onstage"
   ],
   "featured_image": "/wp-content/uploads/2017/12/DSC05001.jpg",
+  "card": {"image": "news/onstage-rules-supplementary-qa.jpg"},
   "description": "Answers from the RoboCupJunior OnStage Committee to common questions about the rules: innovation, the technical video, moving props and interview slides."
 }
 

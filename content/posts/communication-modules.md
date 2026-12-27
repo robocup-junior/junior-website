@@ -7,6 +7,7 @@
     "soccer"
   ],
   "featured_image": "/wp-content/uploads/2025/01/rcjv3_dimensions.png",
+  "card": {"image": "news/communication-modules.png", "background": "#ffffff"},
   "wordpress_excerpt": "<p>Introducing the RCJ Soccer SuperTeam Communication Module A Game-Changer for Referees and Teams To make RCJ Soccer &hellip;</p>\n"
 }
 

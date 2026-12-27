@@ -166,9 +166,9 @@
 .rcjp-card { position: relative; display: flex; flex-direction: column; flex: 1; min-width: 0; margin: 0; padding: 0; border: 1px solid var(--rcj-border); border-radius: 12px; overflow: hidden; background: var(--rcj-white); transition: box-shadow .2s ease; }
 .rcjp-card:hover { box-shadow: 0 8px 24px rgba(0, 18, 66, .12); }
 .rcjp-card:focus-within { outline: var(--rcj-focus); outline-offset: 3px; }
-.rcjp-card-thumb { overflow: hidden; background: var(--rcj-surface-2); }
-.rcjp-card-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; }
-.rcjp-card-thumb:empty { aspect-ratio: 16 / 7; }
+/* Card pictures are 3:2, made by layouts/_partials/card-image.html */
+.rcjp-card-thumb { aspect-ratio: 3 / 2; overflow: hidden; border-bottom: 1px solid var(--rcj-border); background: var(--rcj-surface-2); }
+.rcjp-card-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .rcjp-card-body { padding: 16px 20px 20px; }
 .rcjp-card-body time { display: block; margin-bottom: 4px; color: var(--rcj-muted); font-size: .9375rem; line-height: 1.4; }
 .rcjp .rcjp-card-title { margin: 0; padding: 0; font-family: Poppins, "Source Sans Pro", sans-serif; font-size: 1.0625rem; font-weight: 700; line-height: 1.35; letter-spacing: 0; text-transform: none; }
@@ -178,13 +178,13 @@
 .rcjp .rcjp-card-title a:focus-visible { outline: none; }
 .rcjp-card-excerpt { margin: 8px 0 0; color: var(--rcj-muted); font-size: 1rem; line-height: 1.5; }
 
-/* Archives: one card per row, 240px thumbnail beside date, title and excerpt */
+/* Archives: one card per row, 240px picture set inside the card, beside the
+ * date, title and excerpt. A tall card shows more card, not a taller picture. */
 .rcjp-archive { max-width: 960px; margin: 0 auto; }
 .rcjp-cards-archive { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-.rcjp-cards-archive .rcjp-card { flex-direction: row; align-items: stretch; }
-.rcjp-cards-archive .rcjp-card-thumb { flex: 0 0 240px; }
-.rcjp-cards-archive .rcjp-card-thumb img { height: 100%; min-height: 150px; aspect-ratio: auto; }
-.rcjp-cards-archive .rcjp-card-body { align-self: center; padding: 20px 24px; }
+.rcjp-cards-archive .rcjp-card { flex-direction: row; align-items: center; gap: 24px; padding: 16px; }
+.rcjp-cards-archive .rcjp-card-thumb { flex: 0 0 240px; border: 1px solid var(--rcj-border); border-radius: 8px; }
+.rcjp-cards-archive .rcjp-card-body { padding: 0; }
 .rcjp-cards-archive .rcjp-card-title { font-size: 1.25rem; }
 
 /* Related posts */
@@ -209,14 +209,11 @@
 @media (max-width: 800px) {
   .rcjp-banner { min-height: 180px; padding: 32px 16px 24px; }
   .rcjp-banner-panel { padding: 18px 20px; }
-  /* Cards become a list: small square thumbnail beside the title */
+  /* Cards become a list: small picture beside the title */
   .rcjp-cards, .rcjp-cards-archive { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  .rcjp-cards-archive .rcjp-card { align-items: center; }
-  .rcjp-card { flex-direction: row; align-items: center; }
-  .rcjp-card-thumb, .rcjp-cards-archive .rcjp-card-thumb { flex: 0 0 96px; width: 96px; align-self: stretch; }
-  .rcjp-card-thumb img, .rcjp-cards-archive .rcjp-card-thumb img { height: 100%; min-height: 96px; aspect-ratio: auto; }
-  .rcjp-cards-archive .rcjp-card-body { padding: 12px 16px; }
-  .rcjp-card-body { padding: 12px 16px; }
+  .rcjp-card, .rcjp-cards-archive .rcjp-card { flex-direction: row; align-items: flex-start; gap: 14px; padding: 12px; }
+  .rcjp-card-thumb, .rcjp-cards-archive .rcjp-card-thumb { flex: 0 0 108px; border: 1px solid var(--rcj-border); border-radius: 8px; }
+  .rcjp-card-body { padding: 0; }
   .rcjp-cards-archive .rcjp-card-title { font-size: 1.0625rem; }
   .rcjp-card-excerpt { display: none; }
 }

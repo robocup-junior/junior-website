@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2026/04/asr-2026-news-card.png",
+  "card": {"image": "news/rcjasr26.png", "background": "#b01e1f"},
   "wordpress_excerpt": ""
 }
 

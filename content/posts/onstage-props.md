@@ -7,6 +7,7 @@
     "onstage"
   ],
   "featured_image": "/wp-content/uploads/2018/02/27960913516_d1570873a3_z.jpg",
+  "card": {"image": "news/onstage-props.jpg"},
   "description": "What props are in RoboCupJunior OnStage, the difference between interactive and static props, and good practice for using them in a performance."
 }
 

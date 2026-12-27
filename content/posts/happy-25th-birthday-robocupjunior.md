@@ -7,6 +7,7 @@
     "news"
   ],
   "featured_image": "/wp-content/uploads/2024/10/cropped-RCJ25Years.jpg",
+  "card": {"image": "news/happy-25th-birthday-robocupjunior.jpg", "background": "#ffffff"},
   "wordpress_excerpt": "<p>Happy Birthday RoboCupJunior! The 2024-2025 season marks the celebration of 25 years of RoboCupJunior activities worldwide.</p>\n"
 }
 

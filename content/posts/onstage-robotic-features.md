@@ -7,6 +7,7 @@
     "onstage"
   ],
   "featured_image": "/wp-content/uploads/2025/01/onstage-robot-dogs.webp",
+  "card": {"image": "news/onstage-robotic-features.webp"},
   "wordpress_excerpt": "<p>Introduction Welcome to the world of OnStage robotic performances! This article demonstrates how to prepare for RoboCupJunior &hellip;</p>\n"
 }
 

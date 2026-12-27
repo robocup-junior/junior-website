@@ -12,6 +12,10 @@
   {{- $card := . -}}
   {{- with resources.Get $card.image -}}
     {{- $picture := . -}}
+    {{- /* Phones save photos sideways with a tag that says how to turn them. */ -}}
+    {{- if eq .MediaType.SubType "jpeg" -}}
+      {{- with .Meta }}{{ if gt .Orientation 1 }}{{ $picture = $picture | images.Filter images.AutoOrient }}{{ end }}{{ end -}}
+    {{- end -}}
     {{- with $card.crop }}{{ $picture = $picture.Process (printf "crop %s" .) }}{{ end -}}
     {{- with $card.background -}}
       {{- $picture = $picture.Process (printf "fit 440x280 jpg q90 %s" .) -}}
